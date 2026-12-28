@@ -1,4 +1,4 @@
-<p align="center"><img width="200px" src="pack.png"></p>
+<p align="center"><img width="200px" src="pack.png" alt="logo"></p>
 <h1 align="center">EnchantmentDescriptionsButPersian</h1>
 <p align="center">A resource pack that shows Enchantment Descriptions Minecraft with Persian Language</p>
 
