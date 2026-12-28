@@ -1,7 +1,7 @@
 <h1 align="center">EnchantmentDescriptionsButPersian</h1>
 <p align="center">یه ریسورس پک که بهت هر اینچت رو  توضیح میده</p>
 
-<p align="center">[English](README.md)</p>
+<p align="center"><a href="README.md">English</a></p>
 
 # چرا این؟
 - فونت تمیز و وانیلاطور "رویین" رو داره
