@@ -1,0 +1,29 @@
+name: Build and Upload Release Zip
+
+on:
+  release:
+    types: [published, prereleased]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Create zip file
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          ZIP_NAME="EnchantmentDescriptionsButPersian-v${VERSION}.zip"
+          zip -r "$ZIP_NAME" assets pack.mcmeta pack.png LICENSE README.md
+          echo "ZIP_NAME=$ZIP_NAME" >> "$GITHUB_ENV"
+
+      - name: Upload zip to Release
+        uses: softprops/action-gh-release@3d0d9888cb7fd7b750713d6e236d1fcb99157228 # v3.0.2
+        with:
+          files: ${{ env.ZIP_NAME }}

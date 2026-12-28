@@ -1,0 +1,20 @@
+<h1 align="center">EnchantmentDescriptionsButPersian</h1>
+<p align="center">یه ریسورس پک که بهت هر اینچت رو  توضیح میده</p>
+
+<p align="center">[English](README.md)</p>
+
+# چرا این؟
+- فونت تمیز و وانیلاطور "رویین" رو داره
+- کامل ترجمه شده
+- اوپن سورسه
+
+## چجوری بیارم رو ماینکرفت؟
+1. اول ریسورس پک "EnchantmentDescription" از Modrinth دانلود کن [اینجا کلیک کن](https://modrinth.com/mod/enchantment-descriptions)
+2. بعد از ریلیز های گیت هاب .ZIP رو بگیر
+3. بنداز داخل پوشه ی `resourcepacks`
+4. از تو تنظیمات ریسورس پک فعالش کن
+5. مبارکه!
+
+# لایسنس ها
+[SIL Open Font License 1.1 (OFL-1.1)](https://github.com/MohamadDarvishi/Rooyin)
+[LGPL 2.1](LICENSE)
