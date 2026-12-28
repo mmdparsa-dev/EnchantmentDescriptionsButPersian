@@ -1,4 +1,4 @@
-<p align="center"><img width="200px" src="pack.png"></p>
+<p align="center"><img width="200px" src="pack.png" alt="logo"></p>
 <h1 align="center">EnchantmentDescriptionsButPersian</h1>
 <p align="center">یه ریسورس پک که بهت هر اینچت رو  توضیح میده</p>
 
