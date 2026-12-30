@@ -16,6 +16,9 @@
 4. Enable in resource pack settings
 5. Enjoy!
 
+## Screenshot
+<img width="330" alt="Preview" src="https://github.com/user-attachments/assets/c4986e94-7203-47f5-913b-bff619d6e503" />
+
 # License
 [SIL Open Font License 1.1 (OFL-1.1)](https://github.com/MohamadDarvishi/Rooyin)
 
