@@ -10,7 +10,7 @@
 - اوپن سورسه
 
 ## چجوری بیارم رو ماینکرفت؟
-1. اول ریسورس پک "EnchantmentDescription" از Modrinth دانلود کن [اینجا کلیک کن](https://modrinth.com/mod/enchantment-descriptions)
+1. اول ریسورس پک "EnchantmentDescription" از [Modrinth](https://modrinth.com/mod/enchantment-descriptions) یا [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) بگیر
 2. بعد از ریلیز های گیت هاب .ZIP رو بگیر یا از [CurseForge](https://www.curseforge.com/minecraft/texture-packs/enchantmentdescriptionsbutpersian) بگیر
 3. بنداز داخل پوشه ی `resourcepacks` یا از CurseForge App استفاده کن
 4. از تو تنظیمات ریسورس پک فعالش کن
