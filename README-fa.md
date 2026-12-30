@@ -11,8 +11,8 @@
 
 ## چجوری بیارم رو ماینکرفت؟
 1. اول ریسورس پک "EnchantmentDescription" از Modrinth دانلود کن [اینجا کلیک کن](https://modrinth.com/mod/enchantment-descriptions)
-2. بعد از ریلیز های گیت هاب .ZIP رو بگیر
-3. بنداز داخل پوشه ی `resourcepacks`
+2. بعد از ریلیز های گیت هاب .ZIP رو بگیر یا از [CurseForge](https://www.curseforge.com/minecraft/texture-packs/enchantmentdescriptionsbutpersian) بگیر
+3. بنداز داخل پوشه ی `resourcepacks` یا از CurseForge App استفاده کن
 4. از تو تنظیمات ریسورس پک فعالش کن
 5. مبارکه!
 
