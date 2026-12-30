@@ -16,6 +16,9 @@
 4. از تو تنظیمات ریسورس پک فعالش کن
 5. مبارکه!
 
+## اسکرین شات
+<img width="330" alt="پیش نمایش" src="https://github.com/user-attachments/assets/c4986e94-7203-47f5-913b-bff619d6e503" />
+
 # لایسنس ها
 [SIL Open Font License 1.1 (OFL-1.1)](https://github.com/MohamadDarvishi/Rooyin)
 
