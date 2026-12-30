@@ -10,7 +10,7 @@
 - Open-source
 
 ## How to apply in my minecraft
-1. Download "EnchantmentDescription" from Modrinth [Click Here](https://modrinth.com/mod/enchantment-descriptions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) 
+1. Download "EnchantmentDescription" from [Modrinth](https://modrinth.com/mod/enchantment-descriptions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) 
 2. Download the .ZIP from GitHub releases or [CurseForge](https://www.curseforge.com/minecraft/texture-packs/enchantmentdescriptionsbutpersian)
 3. Put the .ZIP in your `resourcepacks` folder or use CurseForge App
 4. Enable in resource pack settings
